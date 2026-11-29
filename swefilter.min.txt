@@ -1,7 +1,7 @@
 ! Title: Frellwit's Swedish Filter
-! Last updated: Sun, 29 Nov 2026 06:15:59 +0000
+! Last updated: Sun, 29 Nov 2026 12:23:42 +0000
 ! Expires: 5 days
-! Diff-Path: patches/2026.11.29.375.patch#swefilter
+! Diff-Path: patches/2026.11.29.743.patch#swefilter
 ! Diff-Expires: 24 hours
 ! Description: A filter for uBlock Origin that aims to remove regional Swedish ads, tracking, annoyances, scams + badware, and unnecessary bloat.
 ! Homepage: https://github.com/lassekongo83/Frellwits-filter-lists
@@ -1114,6 +1114,7 @@ minhembio.com##div[style="height: 120px;"]:not([id]):not([class])
 minimalisterna.se##p.has-text-align-center:has-text(/i samarbete med/i):upward(.post)
 missatsamtal.se##.nosnaj
 missatsamtal.se##.comment:has(.nosnaj)
+missil.se##.ad-placement, .ad-skyscrapers, .loading-screen
 mitti.se##.profile-native
 mitti.se,praktisktbatagande.se##+js(aeld, scroll, helpers.scroll(id))
 mkse.com##pre:has(.adsbygoogle)
@@ -2549,6 +2550,10 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /page_views$domain=kottchark.se
 /page_view$script,domain=matkasse.se
 /parsely$script,domain=expressen.se
+/partial-ad-placement$domain=missil.se
+/partial-cookies-consent$domain=missil.se
+/partial-loading-screen$domain=missil.se
+/partial-view-tracker$domain=missil.se
 /partners?$domain=hockeynews.se
 /pa-$script,domain=kurera.se|rejsa.nu
 /peertube-plugin-google-analytics

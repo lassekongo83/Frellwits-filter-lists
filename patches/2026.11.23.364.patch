@@ -1,10 +1,10 @@
-diff name:swefilter lines:32 checksum:491d63db2a
+diff name:swefilter lines:39 checksum:5386b07a58
 d2 1
 a2 1
-! Last updated: Sun, 29 Nov 2026 06:15:59 +0000
+! Last updated: Sun, 29 Nov 2026 12:23:42 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.11.29.375.patch#swefilter
+! Diff-Path: patches/2026.11.29.743.patch#swefilter
 d435 1
 a726 1
 guldkanalen.se##.cff-item:has-text(/reklam/i)
@@ -14,6 +14,8 @@ kritiker.se##+js(set, initAdblockModalFlow, noopFunc)
 d1027 1
 a1027 1
 livetsgoda.se##.penci-rlt-popup, a[href*="systembolaget.se"] img, .lg-sidebar-ads, .lg-ad
+a1116 1
+missil.se##.ad-placement, .ad-skyscrapers, .loading-screen
 d1277 1
 a1277 1
 podcasts.nu##.pn-ad-card, .pn-consent
@@ -22,6 +24,11 @@ a1771 1
 zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 a2429 1
 /https?:\/\/(www\.)?reseguiden\.se\/[A-Za-z0-9]+\.js/$script,domain=reseguiden.se
+a2552 4
+/partial-ad-placement$domain=missil.se
+/partial-cookies-consent$domain=missil.se
+/partial-loading-screen$domain=missil.se
+/partial-view-tracker$domain=missil.se
 a3212 2
 ||clickfire.de^$third-party
 ||clickfire.io^$third-party

@@ -1,10 +1,10 @@
-diff name:swefilter lines:192 checksum:491d63db2a
+diff name:swefilter lines:199 checksum:5386b07a58
 d2 1
 a2 1
-! Last updated: Sun, 29 Nov 2026 06:15:59 +0000
+! Last updated: Sun, 29 Nov 2026 12:23:42 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.11.29.375.patch#swefilter
+! Diff-Path: patches/2026.11.29.743.patch#swefilter
 d108 1
 d169 1
 a169 1
@@ -58,6 +58,8 @@ a1039 1
 ljudochbild.se##.adremark, .coofad, .hidead, .phoneads, .pricecomp, .offerz, .type-articleadvertorial, .adblock, .lbplussinfo, .popup-overlayx, a[href*="/advertorial"], a[href*="/advertorial"] + .textbox, .prisjakt, #stickleft, #stickright, .adbox, .mainbanner, .egenannonse, section[aria-label="Annonse"]
 a1042 1
 ljudochbild.se##:is(.Annonsinnehåll, .Annonsørinnhold):upward(.maincol, a)
+a1119 1
+missil.se##.ad-placement, .ad-skyscrapers, .loading-screen
 d1155 1
 a1157 1
 moviezine.se##div[style^="min-height"]:has([data-desktop-ad-unit-id], [data-mobile-ad-unit-id])
@@ -134,6 +136,11 @@ a2428 1
 /https?:\/\/(www\.)?tranakampsport\.se\/[^\/]+\/[^\/]+\/?$/$script,domain=tranakampsport.se
 a2441 1
 /images/*casino$domain=sporttv.nu
+a2548 4
+/partial-ad-placement$domain=missil.se
+/partial-cookies-consent$domain=missil.se
+/partial-loading-screen$domain=missil.se
+/partial-view-tracker$domain=missil.se
 d2550 1
 a2550 1
 /pa-$script,domain=kurera.se|rejsa.nu
