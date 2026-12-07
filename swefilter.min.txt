@@ -1,7 +1,7 @@
 ! Title: Frellwit's Swedish Filter
-! Last updated: Sun, 06 Dec 2026 06:15:42 +0000
+! Last updated: Mon, 07 Dec 2026 05:57:01 +0000
 ! Expires: 5 days
-! Diff-Path: patches/2026.12.6.375.patch#swefilter
+! Diff-Path: patches/2026.12.7.356.patch#swefilter
 ! Diff-Expires: 24 hours
 ! Description: A filter for uBlock Origin that aims to remove regional Swedish ads, tracking, annoyances, scams + badware, and unnecessary bloat.
 ! Homepage: https://github.com/lassekongo83/Frellwits-filter-lists
@@ -112,6 +112,7 @@ affarsstaden.se##:is(.uagb-ifb-content):has(a[href*="casino"])
 affarsvarlden.se##div[class*="ad-desktop"]
 affarsvarlden.se##main > div > div > div:last-child:not(:only-child, :first-child):has-text(Annons från)
 aftonbladet.se##article .layout-component:has(span[class*="adLabel"])
+aftonbladet.se##article[class*="_teaserBody"]:has(a[href*="www.aftonbladet.se/erbjudanden"])
 aftonbladet.se##article[class^="article-wrapper"] ~ div[class^="hyperion"]:has(a[href*="/t?a="], a[href*="/click"], a[href^="http"][nofollow], a[href^="http"][rel*="nofollow"], iframe[src*="pricerunner"], iframe[src*="/ads/"])
 aftonbladet.se##article[class^="article-wrapper"] strong:has-text(/annons/i):upward(1)
 aftonbladet.se##aside > div[class^="_wrapper"]:has(div[class^="_adLabel"])
@@ -1245,7 +1246,7 @@ obosdamallsvenskan.se,elitettan.se##.rmss_module-sponsors, .rmss_ap-top-ad, .rms
 obsid.se##aside .textwidget:has(a[href*="casino"], a[href*="betting"], a[href*="spel"])
 offside.org,magasinetfilter.se###opab-modal, .opab-footer-offer
 omkonst.com##.annonser-vit
-omni.se##div[class^="TopPanoramaAd"], div[class^="StickySideAd"], div[class*="_native"], div[class^="Ad_placement"], div[class*="PanoramaAd_"], div[class*="adContainer"]
+omni.se##div[class^="TopPanoramaAd"], div[class^="StickySideAd"], div[class*="_native"], div[class^="Ad_placement"], div[class*="PanoramaAd_"], div[class*="adContainer"], .advertory-omni-ad-slot-wrapper
 omtanke.today##.featured, .post-wrapper:empty
 opulens.se##div[class^="secondary"] .widget_custom_html:has(a[href*="casino"])
 opulens.se##h3.widget-title:has-text(/annons/i) ~ .textwidget
@@ -2401,7 +2402,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget="product-widget"])
 /getRandomAd$domain=fotbollsthlm.se
 /getadd$domain=bovision.se
 /get.aspx?AdSlotID$script
-/glimr$script,domain=aftonbladet.se|blocket.se
+/glimr$script,domain=aftonbladet.se|blocket.se|omni.se
 /glimr-static$domain=~klart.se
 /gmetrics$domain=reseguiden.se
 /gofo_revive$domain=grundskoletidningen.se
