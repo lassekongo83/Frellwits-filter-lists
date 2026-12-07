@@ -1329,7 +1329,7 @@ utm_$document,removeparam=/^utm_/,domain=tv.nu|booli.se|expressen.se|aftonbladet
 /events.js$domain=forsvarstidningen.se|stromsundsgratistidning.se|sverigerunt.se|skargardsradion.se
 /event$ping,xhr,domain=lokalti.se|skyscanner.se|feber.se|tjock.se
 /firebase-analytics.js$domain=stoppapressarna.se|alltomkungligt.se|zeinaskitchen.se|jennysmatblogg.nu|filippoon.se|lindasbakskola.se
-/glimr$script,domain=aftonbladet.se|blocket.se
+/glimr$script,domain=aftonbladet.se|blocket.se|omni.se
 /pageView$xhr,domain=altinget.se|ifokus.se
 /ping$domain=kimura.se
 /plausible$script,domain=kurera.se|aip.nu
@@ -1694,6 +1694,7 @@ aftonbladet.se##section[class^="twocolumnlayout-main"] > div[class^="usermsgtoas
 aftonbladet.se##.cd-title:has-text(Annons):upward(.countdown__main)
 aftonbladet.se##.advertory-aftonbladet-integration:matches-css(before, content: "ANNONS"):upward(track-element)
 aftonbladet.se##article .layout-component:has(span[class*="adLabel"])
+aftonbladet.se##article[class*="_teaserBody"]:has(a[href*="www.aftonbladet.se/erbjudanden"])
 ! remnants of the old site
 aftonbladet.se##div[class^="stickylogin"]
 aftonbladet.se##article[class^="article-wrapper"] ~ div[class^="hyperion"]:has(a[href*="/t?a="], a[href*="/click"], a[href^="http"][nofollow], a[href^="http"][rel*="nofollow"], iframe[src*="pricerunner"], iframe[src*="/ads/"])
@@ -1711,7 +1712,7 @@ svd.se###mega-ad-wrapper, #svd-top-ad, div[class*="advertory"], div[data-custom-
 svd.se##body:style(visibility:visible!important;)
 svd.se##article:has(div[class^="NativeBarWrapper"])
 ! Omni
-omni.se##div[class^="TopPanoramaAd"], div[class^="StickySideAd"], div[class*="_native"], div[class^="Ad_placement"], div[class*="PanoramaAd_"], div[class*="adContainer"]
+omni.se##div[class^="TopPanoramaAd"], div[class^="StickySideAd"], div[class*="_native"], div[class^="Ad_placement"], div[class*="PanoramaAd_"], div[class*="adContainer"], .advertory-omni-ad-slot-wrapper
 ! Klart
 klart.se##div[id^="sp_message_container"], #overlay, .-panorama-ad-wrapper, div[id^="ad-wrapper"]
 klart.se##.ad-text:has-text(/annons/i):upward(.content-box-list__item)
