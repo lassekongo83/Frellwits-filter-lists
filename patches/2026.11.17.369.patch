@@ -1,10 +1,13 @@
-diff name:swefilter lines:241 checksum:59a6053643
+diff name:swefilter lines:273 checksum:fcc768f3df
 d2 1
 a2 1
-! Last updated: Fri, 11 Dec 2026 05:03:07 +0000
+! Last updated: Sat, 12 Dec 2026 07:35:22 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.11.303.patch#swefilter
+! Diff-Path: patches/2026.12.12.455.patch#swefilter
+a40 1
+.se/api/*/*.js$domain=feber.se|tjock.se
+d81 1
 a99 1
 240x240px*.mp4$domain=fisheco.se
 a113 1
@@ -37,6 +40,15 @@ d443 6
 d557 1
 a557 1
 fastighetssverige.se##a[href*="/banner/out/"], .bnr_box, div[class^="panel"][style*="lightgoldenrodyellow"], .ad-label-after, div[id^="ads_"], a[href*="/annons/"]
+d564 2
+a565 4
+feber.se,tjock.se##div[class$="_adstripeBox"]:upward(article)
+feber.se,tjock.se##div[role="dialog"][aria-label="Annons"], div[data-slot], div[data-native-slot="1"], article[data-feed-section="promotion"], .bank-outsider
+feber.se,tjock.se##+js(json-prune, event)
+feber.se,tjock.se##+js(prevent-fetch, url:/api\/.*$/)
+d569 1
+a569 1
+feber.se,tjock.se##.column:has(> div > a[target])
 d591 1
 a591 1
 fisheco.se##div[data-advanced-ads-id]:upward(1)
@@ -62,6 +74,10 @@ d856 1
 a856 1
 idrottensaffarer.se##.bg-card:has(a[rel*="sponsored"])
 d892 2
+d912 1
+a912 2
+juligen.se##+js(acs, juligenSnowConfig)
+juligen.se##.juligen-ads-box-widget, .snow-control-container
 d957 1
 a957 1
 kolla.tv##.annonserBanner
@@ -77,6 +93,8 @@ livetsgoda.se##.penci-rlt-popup, a[href*="systembolaget.se"] img, .lg-sidebar-ad
 livetsgoda.se,betongforeningen.se,espressomedia.se,ordfrontmagasin.se,europaportalen.se,battregolf.se,nitroz.se,magasinethockey.se,twostrokerider.se,eqotime.com,newsvoice.se,tranakampsport.se,thepattayanewsse.com,handbollskanalen.se,infobladet.com,svenskamagasinet.nu,krogguiden.se,nyemissioner.se##a[target$="blank"] img:not([class^="tweet"])
 a1071 1
 magasinetkonkret.se##+js(aeld, DOMContentLoaded, checkBlocker)
+a1081 1
+mallorcanyheter.com##.fbyra-banner
 a1120 1
 missil.se##.ad-placement, .ad-skyscrapers, .loading-screen
 d1153 2
@@ -129,6 +147,9 @@ a1626 1
 travnet.se##div.fixed:has(button[aria-label="Stäng"])
 a1627 1
 travnet.se##html.overflow-hidden:remove-class(overflow-hidden)
+d1646 1
+a1646 1
+tv4.se,skippo.se,koket.se,travnet.se,f1news.se,marcusoscarsson.se,feber.se,tjock.se##.maxetise
 d1650 1
 a1650 4
 tvsporten.nu##div[class*="EventListInsert_insert"]:has(div[class*="ResponsiveAd"])
@@ -149,16 +170,20 @@ a1963 1
 ##div[data-advanced-ads-id]
 a2094 1
 /1260x300.mp4?autoplay$domain=fisheco.se
+a2116 1
+/OneSignalSDK$domain=rakapuckar.com
 d2123 1
 a2166 1
 /advertising$script,domain=goteborgnyheter.se
+d2209 1
+d2216 1
 d2251 1
 d2313 1
 a2313 1
 /cookies-and-content-security-policy$script,domain=cannabisifokus.se|sd.se|tfkriminalvard.se|sportbilen.se|fisheco.se|sparadkrona.se|handelskammaren.com
 d2317 1
 a2317 1
-/cookie-law-info$script,domain=startaochdriva.se|sverige.nu|conpot.se|firstclassmagazine.se|kvalitetsmagasinet.se|miljo-utveckling.se|techtidningen.se|vdtidningen.se|gullislastips.se|nyfiknainvesterare.se|bussmagasinet.se|torbjornstips.se|insikt24.se|sulkysport.se|battrestadsdel.se|80-talet.se|goteborgnyheter.se|elitepadel.se|vetenskaphalsa.se|rakapuckar.com|surveyors.se|maximumsports.se|globalportalen.org|juligen.se|sakerhund.se|radiosol.se|norrkopingsguiden.se|mustangclubsweden.org|mallorcanyheter.com|viivilla.se|kalmarposten.se|travelandtourworld.se|bostadspolitik.se|hundguiden.com|hemslojd.se|utstallningskritik.se
+/cookie-law-info$script,domain=startaochdriva.se|sverige.nu|conpot.se|firstclassmagazine.se|kvalitetsmagasinet.se|miljo-utveckling.se|techtidningen.se|vdtidningen.se|gullislastips.se|nyfiknainvesterare.se|bussmagasinet.se|torbjornstips.se|insikt24.se|sulkysport.se|battrestadsdel.se|80-talet.se|goteborgnyheter.se|elitepadel.se|vetenskaphalsa.se|surveyors.se|globalportalen.org|juligen.se|radiosol.se|norrkopingsguiden.se|mustangclubsweden.org|mallorcanyheter.com|kalmarposten.se|travelandtourworld.se|bostadspolitik.se|hundguiden.com|hemslojd.se|utstallningskritik.se
 d2324 1
 d2356 1
 a2356 1
@@ -183,6 +208,8 @@ a2549 4
 d2551 1
 a2551 1
 /pa-$script,domain=kurera.se|rejsa.nu|onkologiisverige.se
+a2597 1
+/plugins/cm-cookie-consent$script,domain=viivilla.se
 d2600 2
 a2601 1
 /plugins/complianz-gdpr$script,domain=iconmagazine.se|vilaser.se|tidningenglobal.se|tidningensyre.se|landetsfria.se|fempers.se|brollopsmagasinet.se|megafonen.se|kyrka.se|sjofartstidningen.se|pensionarsliv.se|aktuellsakerhet.se|maklarvarlden.se|sjomannen.se|livsmedelsnyheter.se|dovastidning.se|vgrfokus.se|samefolket.se|surfzone.se|magasinetkonkret.se|samerna.se|affarsstaden.se|livsmedelifokus.se|bodennytt.se|dialasen.com|aftonkuriren.com|samtiden.nu|alltomhallbarhet.se|luleapride.se|onkologiisverige.se|epilepsi.se|nyhetersto.se|opulens.se|orkesterjournalen.se|brafiler.se|funktionshinderpolitik.se|sjomatsframjandet.se|fastighetssverige.se|hotellorestaurang.se|citymark.today|byggvarlden.se|kurera.se|daisybeauty.com
@@ -191,10 +218,15 @@ a2611 1
 d2689 1
 a2689 1
 /plugins/real-cookie-banner$domain=bebisvarlden.se|bluum.se|namnmarkning.se|gobokhandeln.se
+d2782 1
 a2805 1
 /rytics.js$domain=eurocampings.se
+d2842 1
 a2932 1
 /vendor-tracking$domain=brollopsguiden.com
+d2953 1
+a2953 1
+/wp-content/banners$image,frame
 d2965 2
 a2966 2
 /wp-content/uploads/*annons$image,media,domain=~datahjelperne.no|~annonsere.gulesider.no|~annonsmarknan.se
