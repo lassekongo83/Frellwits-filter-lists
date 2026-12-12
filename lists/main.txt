@@ -63,7 +63,6 @@
 .se/uploads/images/banners/
 .se/widgets/ads/
 .se/wdg/vda-active
-.se/wp-content/banners/
 .se/wp-content/uploads/_banners/
 /468adrotate.php
 /?adsforwp_front_js
@@ -237,7 +236,7 @@
 /yield-ad-loader
 /webbresurser/banner/*
 /wordads-classes/js/*
-/wp-content/banners$image
+/wp-content/banners$image,frame
 /wp-content/static/unruly.js$script
 /wp-content/uploads/*bettingstugan$image
 /wp-content/uploads/*Casinodealen$image
@@ -1297,7 +1296,7 @@ automation.se,verkstadstidningen.se,transportnytt.se,datormagazin.se,cykelmagasi
 lakartidningen.se,canariajournalen.se,familjeliv.se,brollopstorget.se,rodeo.net,modette.se,loppi.se,devote.se,alltforforaldrar.se,vimedbarn.se##.advertisement
 chef.se,fokus.se##.Blurb--native
 vilarare.se,tidningenridsport.se,sulkysport.se##.adcontainer
-tv4.se,skippo.se,koket.se,travnet.se,f1news.se,marcusoscarsson.se##.maxetise
+tv4.se,skippo.se,koket.se,travnet.se,f1news.se,marcusoscarsson.se,feber.se,tjock.se##.maxetise
 xn--sporthnt-5za.se,killsteal.se,samnytt.se,samnytt.nu,obsid.se,senses.se,teknologiexperten.se,sverige.nu,enterprisemagazine.se,haboportalen.se,bike.se,xn--lgenhet-5wa.nu,samtiden.nu,tvmatchen.nu,hockeynews.se##a[href*="casino"]
 gamereactor.se,hitta.se,hundnytt.se,vatternrundan.se##a[rel="sponsored"]
 klart.se,hockeynews.se,fotbolltransfers.com,hitta.se,sverigerunt.se,tvmatchen.nu,husbilskompisar.se,yummie.se##a[rel*="sponsored"]
@@ -2122,19 +2121,19 @@ gamereactor.se##+js(set, adblockEnabled, falseFunc)
 ||plausible.io^$script,redirect-rule=noop.js,domain=feber.se|tjock.se
 ||feber.se/native/$third-party
 ||mediadelivery.net/embed/*?autoplay=true$frame,removeparam=autoplay,domain=feber.se|tjock.se
-/p/s/*.js$domain=feber.se|tjock.se
+.se/api/*/*.js$domain=feber.se|tjock.se
 /maxapi.js$domain=feber.se|tjock.se
 /api/status$domain=feber.se|tjock.se
-/api/n$domain=feber.se|tjock.se
-/api/w$domain=feber.se|tjock.se
 ||img.feber.se/k/$image,domain=feber.se|tjock.se
-feber.se,tjock.se##div[role="dialog"][aria-label="Annons"], div[data-slot], div[data-native-slot="1"], article[data-feed-section="promotion"]
-feber.se,tjock.se##.column:has(> div > a > picture > img[src*="//img.feber.se/k/"])
-feber.se,tjock.se##main > div[data-page="1"] > div:not([class]):has([data-feed-section="sponsored"])
+feber.se,tjock.se##div[role="dialog"][aria-label="Annons"], div[data-slot], div[data-native-slot="1"], article[data-feed-section="promotion"], .bank-outsider
+feber.se,tjock.se##.column:has(> div > a[target])
+feber.se,tjock.se##div[class$="_adstripeBox"]:upward(article)
 feber.se,tjock.se##a[onclick^="plausible"]:remove-attr(onclick)
 feber.se,tjock.se##+js(set-session-storage-item, fs, 1)
 feber.se,tjock.se##+js(set, dovideostuffAD, noopFunc)
 feber.se,tjock.se##+js(set, B.ab, false)
+feber.se,tjock.se##+js(json-prune, event)
+feber.se,tjock.se##+js(prevent-fetch, url:/api\/.*$/)
 /DAC.js$domain=swedroid.se
 swedroid.se##div[id$="_ad"], div[id$="_ad_mobile"], .externalTopMobile, #externalTopMobile, #nativendo-mainfeed + aside > .article, .article-footer > h3, .article-footer > .aeChart, #newExternal, div[onclick*="prisjakt.nu/produkt"], a[href*="prisjakt.nu/produkt"], .article-footer a[href*="/vb/"][target]
 swedroid.se##a[target="_blank"]:upward(li.Notice):remove()
@@ -2500,6 +2499,7 @@ tvsporten.nu##div[class*="EventListInsert_insert"]:has(div[class*="ResponsiveAd"
 tvsporten.nu##div[class*="Layout_panoramaContent"]:style(padding-top:unset!important;)
 tvsporten.nu##.tvs-cta-box:has(a[rel*="sponsored"])
 /blekinge.min.js$domain=rakapuckar.com
+/OneSignalSDK$domain=rakapuckar.com
 rakapuckar.com##.sidead_border, .bm-random-ads-wrapper
 rakapuckar.com##a[href="https://rakapuckar.com/author/rakapuckar/"]:upward(.td-cpt-post)
 skyttesport.se##.main-partners, .cooperation-partners
@@ -3140,7 +3140,7 @@ aletorget.se,alingsastorget.se,almhulttorget.se,alvestatorget.se,amaltorget.se,a
 /soledad/js/detector.js
 ! Specific wordpress cookie annoyances
 /plugins/complianz-gdpr$script,domain=iconmagazine.se|vilaser.se|tidningenglobal.se|tidningensyre.se|landetsfria.se|fempers.se|brollopsmagasinet.se|megafonen.se|kyrka.se|sjofartstidningen.se|pensionarsliv.se|aktuellsakerhet.se|maklarvarlden.se|sjomannen.se|livsmedelsnyheter.se|dovastidning.se|vgrfokus.se|samefolket.se|surfzone.se|magasinetkonkret.se|samerna.se|affarsstaden.se|livsmedelifokus.se|bodennytt.se|dialasen.com|aftonkuriren.com|samtiden.nu|alltomhallbarhet.se|luleapride.se|onkologiisverige.se|epilepsi.se|nyhetersto.se|opulens.se|orkesterjournalen.se|brafiler.se|funktionshinderpolitik.se|sjomatsframjandet.se|fastighetssverige.se|hotellorestaurang.se|citymark.today|byggvarlden.se|kurera.se|daisybeauty.com
-/cookie-law-info$script,domain=startaochdriva.se|sverige.nu|conpot.se|firstclassmagazine.se|kvalitetsmagasinet.se|miljo-utveckling.se|techtidningen.se|vdtidningen.se|gullislastips.se|nyfiknainvesterare.se|bussmagasinet.se|torbjornstips.se|insikt24.se|sulkysport.se|battrestadsdel.se|80-talet.se|goteborgnyheter.se|elitepadel.se|vetenskaphalsa.se|rakapuckar.com|surveyors.se|maximumsports.se|globalportalen.org|juligen.se|sakerhund.se|radiosol.se|norrkopingsguiden.se|mustangclubsweden.org|mallorcanyheter.com|viivilla.se|kalmarposten.se|travelandtourworld.se|bostadspolitik.se|hundguiden.com|hemslojd.se|utstallningskritik.se
+/cookie-law-info$script,domain=startaochdriva.se|sverige.nu|conpot.se|firstclassmagazine.se|kvalitetsmagasinet.se|miljo-utveckling.se|techtidningen.se|vdtidningen.se|gullislastips.se|nyfiknainvesterare.se|bussmagasinet.se|torbjornstips.se|insikt24.se|sulkysport.se|battrestadsdel.se|80-talet.se|goteborgnyheter.se|elitepadel.se|vetenskaphalsa.se|surveyors.se|globalportalen.org|juligen.se|radiosol.se|norrkopingsguiden.se|mustangclubsweden.org|mallorcanyheter.com|kalmarposten.se|travelandtourworld.se|bostadspolitik.se|hundguiden.com|hemslojd.se|utstallningskritik.se
 /cookies-and-content-security-policy$script,domain=cannabisifokus.se|sd.se|tfkriminalvard.se|sportbilen.se|fisheco.se|sparadkrona.se|handelskammaren.com
 /plugins/gdpr-cookie-compliance$script,domain=goteborgsgolfaren.se|bfn.se|hbgcity.se|baraboras.se
 /plugins/quantcast-choice$script,domain=javligtgott.se|villalivet.se
@@ -3163,6 +3163,7 @@ aletorget.se,alingsastorget.se,almhulttorget.se,alvestatorget.se,amaltorget.se,a
 /plugins/ilmenite-cookie-consent$script,domain=historiskan.se
 /plugins/cookie-samtycke$script,domain=storstad.se
 /plugins/proposition-cookie-consent$script,domain=samfalligheterna.se|idrottsbranschen.se
+/plugins/cm-cookie-consent$script,domain=viivilla.se
 /cookies-and-content$script,domain=freedomtravel.se
 
 ! -- Unbreak
@@ -3795,8 +3796,8 @@ krogen.se##.newsletter-notice-container, .bottom-dialog
 krogen.se##div.mark:matches-css(after, content: "ANNONS")
 krogen.se##a.article-link:has-text(Annons:):upward(.sp-article-content)
 /sparkles$domain=juligen.se
-/snow-effect$domain=juligen.se
-juligen.se##.juligen-ads-box-widget
+juligen.se##+js(acs, juligenSnowConfig)
+juligen.se##.juligen-ads-box-widget, .snow-control-container
 samefolket.se##.elementor-top-column .elementor-widget-image:has(a[href]:not([href^="/"]):not([href*="samefolket.se"]))
 kullaliv.se##.cookies_wrap
 /woxikon-se-longform/prebid-load.js$domain=woxikon.se
@@ -3982,3 +3983,4 @@ thaimassageguiden.se##.w-\[300px\]:has(a[href*="/ads/"])
 ||automatos.se/p/$script
 automatos.se##div[aria-label="Kakor"]
 /advertising$script,domain=goteborgnyheter.se
+mallorcanyheter.com##.fbyra-banner
