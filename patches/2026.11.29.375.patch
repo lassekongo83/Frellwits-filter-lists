@@ -1,10 +1,10 @@
-diff name:swefilter lines:212 checksum:4d1d917769
+diff name:swefilter lines:236 checksum:6863dec5e3
 d2 1
 a2 1
-! Last updated: Tue, 15 Dec 2026 09:37:42 +0000
+! Last updated: Thu, 17 Dec 2026 06:48:10 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.15.577.patch#swefilter
+! Diff-Path: patches/2026.12.17.408.patch#swefilter
 a40 1
 .se/api/*/*.js$domain=feber.se|tjock.se
 d81 1
@@ -44,6 +44,8 @@ d442 6
 d556 1
 a556 1
 fastighetssverige.se##a[href*="/banner/out/"], .bnr_box, div[class^="panel"][style*="lightgoldenrodyellow"], .ad-label-after, div[id^="ads_"], a[href*="/annons/"]
+a561 1
+feber.se,tjock.se##article[data-native="true"]:upward(1)
 d563 2
 a564 4
 feber.se,tjock.se##div[class$="_adstripeBox"]:upward(article)
@@ -65,6 +67,10 @@ d728 1
 d818 1
 a818 1
 hrnytt.se##.fbt-slot
+d853 1
+a853 2
+idrottsbranschen.se##.ib-annons, .ib-samtycke, .ib-start-sponsrat
+idrottsbranschen.se##.ib-artikel-last[hidden]:remove-attr(hidden)
 d888 2
 d908 1
 a908 2
@@ -73,6 +79,9 @@ juligen.se##.juligen-ads-box-widget, .snow-control-container
 d949 1
 a949 1
 kobe.se##.post-item:has(a[href*="casino"])
+d960 1
+a960 1
+konsumentmagasinet.se##.samtyk-root
 d1018 1
 a1018 1
 linux.se,fastighetssverige.se,byggvarlden.se##.post:has(a[href*="/annons"])
@@ -102,6 +111,8 @@ opulens.se##h3.widget-title:has-text(/annons/i) ~ .textwidget
 d1345 1
 a1345 1
 runnersworld.se,motormagasinet.se,dagenshandel.se,food-supply.se,plastnet.se,habit.se,woodnet.se,foodnet.se,processnet.se,packnet.se,medtechmagazine.se,recyclingnet.se,rt-forum.se,fri-kopenskap.se,cleannet.se,metal-supply.se,entreprenad.com,branschstegen.se,bio.se,svenskahousegruppen.se,hembygd.se##.modal-open:style(overflow:initial!important)
+a1352 1
+samfalligheterna.se##.sf-artikel-last[hidden]:remove-attr(hidden)
 a1618 1
 transportforetagen.se###cookiescript_injected_wrapper
 a1620 1
@@ -121,6 +132,9 @@ d1766 2
 a1767 2
 zeinaskitchen.se,trafiksakerhet.se,boktugg.se,lakartidningen.se,villalivet.se,fastighetsvarlden.se,aktieskolan.se##+js(acs, monsterinsights_frontend)
 zeinaskitchen.se,trafiksakerhet.se,boktugg.se,lakartidningen.se,villalivet.se,fastighetsvarlden.se,aktieskolan.se##+js(set, mi_track_user, false)
+d2087 1
+a2087 1
+*$ping,domain=nordicinformer.com|fiskejournalen.se|fordonsteknik.net|byggteknik.org|forestindustry.org|autoteknik.net|entreprenoren.net|byggforum.net|feber.se|tjock.se|guldkanalen.se|butikstrender.se|pepperdeals.se|recipify.com|inkopsradet.se|upphandling24.se|svenskverkstad.se|samfalligheterna.se|idrottsbranschen.se|transportnytt.se
 a2095 1
 /1260x300.mp4?autoplay$domain=fisheco.se
 a2117 1
@@ -163,17 +177,18 @@ a2599 1
 d2602 2
 a2603 1
 /plugins/complianz-gdpr$script,domain=iconmagazine.se|vilaser.se|tidningenglobal.se|tidningensyre.se|landetsfria.se|fempers.se|brollopsmagasinet.se|megafonen.se|kyrka.se|sjofartstidningen.se|pensionarsliv.se|aktuellsakerhet.se|maklarvarlden.se|sjomannen.se|livsmedelsnyheter.se|dovastidning.se|vgrfokus.se|samefolket.se|surfzone.se|magasinetkonkret.se|samerna.se|affarsstaden.se|livsmedelifokus.se|bodennytt.se|dialasen.com|aftonkuriren.com|samtiden.nu|alltomhallbarhet.se|luleapride.se|onkologiisverige.se|epilepsi.se|nyhetersto.se|opulens.se|orkesterjournalen.se|brafiler.se|funktionshinderpolitik.se|sjomatsframjandet.se|fastighetssverige.se|hotellorestaurang.se|citymark.today|byggvarlden.se|kurera.se|daisybeauty.com
+d2607 1
 d2609 1
 a2609 1
 /plugins/cookie-notice$script,domain=bildobubbla.se|zeromagazine.nu|sverigespringer.se|sillyseason.se|gentlemannaguiden.com|svensktidskrift.se|schack.se|kobe.se|tidningenproffs.se|underbaraclaras.se|dalabygden.se|lansposten.se|sormlandsbygden.se|rockbladet.se|globalbar.se|seniornet.se|skellefteamedia.se|sillybladet.se|zlatanism.se|fotbollsnytt.nu|voov.nu|matochdrycker.se|ladiesabroad.se|villatidningen.se|itgurun.se|riktpunkt.nu|matnytt.com|serieframjandet.se|teknikhandboken.se|doku.nu|sandaren.se|dagensmuslim.se
 a2613 1
 /plugins/disabled-source-disabled-right-click-and-content-protection
-d2683 1
-a2683 1
+d2683 2
+a2684 1
 /plugins/pressidium-cookie-consent$script,domain=undervarttak.se
 d2691 1
 a2691 1
-/plugins/real-cookie-banner$domain=bebisvarlden.se|bluum.se|namnmarkning.se|gobokhandeln.se
+/plugins/real-cookie-banner$domain=bebisvarlden.se|bluum.se|gobokhandeln.se
 d2784 1
 a2807 1
 /rytics.js$domain=eurocampings.se
@@ -183,6 +198,13 @@ a2934 1
 d2955 1
 a2955 1
 /wp-content/banners$image,frame
+a2988 1
+/wp-content\/uploads\/[a-f0-9]+\/dist/$script,domain=namnmarkning.se
+d3024 2
+a3025 3
+/_astro/AdSlot$domain=samfalligheterna.se|idrottsbranschen.se
+/_astro/ArticlePaywall$domain=samfalligheterna.se|idrottsbranschen.se
+/_astro/ConsentBanner$domain=samfalligheterna.se|idrottsbranschen.se
 a3048 1
 @@/umbraco/engage/management$xmlhttprequest
 d3052 1
@@ -211,3 +233,5 @@ a3549 1
 d3564 1
 a3719 1
 ||utmmanager.net^$third-party
+a3737 1
+||wct-3.com^$third-party

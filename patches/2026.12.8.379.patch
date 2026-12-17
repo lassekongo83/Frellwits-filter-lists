@@ -1,10 +1,10 @@
-diff name:swefilter lines:90 checksum:4d1d917769
+diff name:swefilter lines:117 checksum:6863dec5e3
 d2 1
 a2 1
-! Last updated: Tue, 15 Dec 2026 09:37:42 +0000
+! Last updated: Thu, 17 Dec 2026 06:48:10 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.15.577.patch#swefilter
+! Diff-Path: patches/2026.12.17.408.patch#swefilter
 a40 1
 .se/api/*/*.js$domain=feber.se|tjock.se
 d81 1
@@ -18,6 +18,8 @@ a-traktorer.se##span.smallcaps:has-text(Våra samarbetspartners):upward(1)
 d428 1
 a428 1
 datormagazin.se,skogen.se,studeravidare.se,automation.se,fojo.se,sverigestidskrifter.se,80-talet.se##.cky-consent-container
+a557 1
+feber.se,tjock.se##article[data-native="true"]:upward(1)
 d559 2
 a560 4
 feber.se,tjock.se##div[class$="_adstripeBox"]:upward(article)
@@ -29,6 +31,10 @@ a564 1
 feber.se,tjock.se##.column:has(> div > a[target])
 a617 1
 forskning.se###vr-modal
+d850 1
+a850 2
+idrottsbranschen.se##.ib-annons, .ib-samtycke, .ib-start-sponsrat
+idrottsbranschen.se##.ib-artikel-last[hidden]:remove-attr(hidden)
 d903 1
 a903 2
 juligen.se##+js(acs, juligenSnowConfig)
@@ -36,14 +42,22 @@ juligen.se##.juligen-ads-box-widget, .snow-control-container
 d944 1
 a944 1
 kobe.se##.post-item:has(a[href*="casino"])
+d955 1
+a955 1
+konsumentmagasinet.se##.samtyk-root
 a1073 1
 mallorcanyheter.com##.fbyra-banner
+a1351 1
+samfalligheterna.se##.sf-artikel-last[hidden]:remove-attr(hidden)
 d1647 1
 a1647 1
 tv4.se,skippo.se,koket.se,travnet.se,f1news.se,marcusoscarsson.se,feber.se,tjock.se##.maxetise
 d1719 1
 a1719 1
 villalivet.se##.mtsnb, .villalivet-target, a[href*="/sponsrat-innehall/"], div[data-td-block-uid="tdi_85"], a[href*="utm_campaign"][target="_blank"], div[data-td-block-uid="tdi_87"], #hb-consent-banner, .vlan, #vlto-topscroll
+d2089 1
+a2089 1
+*$ping,domain=nordicinformer.com|fiskejournalen.se|fordonsteknik.net|byggteknik.org|forestindustry.org|autoteknik.net|entreprenoren.net|byggforum.net|feber.se|tjock.se|guldkanalen.se|butikstrender.se|pepperdeals.se|recipify.com|inkopsradet.se|upphandling24.se|svenskverkstad.se|samfalligheterna.se|idrottsbranschen.se|transportnytt.se
 a2120 1
 /OneSignalSDK$domain=rakapuckar.com
 a2169 1
@@ -66,19 +80,30 @@ a2566 1
 /plausible$script,domain=kurera.se|aip.nu|skanesfolkblad.se
 a2605 1
 /plugins/cm-cookie-consent$script,domain=viivilla.se
+d2612 1
 d2614 1
 a2614 1
 /plugins/cookie-notice$script,domain=bildobubbla.se|zeromagazine.nu|sverigespringer.se|sillyseason.se|gentlemannaguiden.com|svensktidskrift.se|schack.se|kobe.se|tidningenproffs.se|underbaraclaras.se|dalabygden.se|lansposten.se|sormlandsbygden.se|rockbladet.se|globalbar.se|seniornet.se|skellefteamedia.se|sillybladet.se|zlatanism.se|fotbollsnytt.nu|voov.nu|matochdrycker.se|ladiesabroad.se|villatidningen.se|itgurun.se|riktpunkt.nu|matnytt.com|serieframjandet.se|teknikhandboken.se|doku.nu|sandaren.se|dagensmuslim.se
 a2618 1
 /plugins/disabled-source-disabled-right-click-and-content-protection
-d2688 1
-a2688 1
+d2688 2
+a2689 1
 /plugins/pressidium-cookie-consent$script,domain=undervarttak.se
+d2696 1
+a2696 1
+/plugins/real-cookie-banner$domain=bebisvarlden.se|bluum.se|gobokhandeln.se
 d2789 1
 d2850 1
 d2962 1
 a2962 1
 /wp-content/banners$image,frame
+a2995 1
+/wp-content\/uploads\/[a-f0-9]+\/dist/$script,domain=namnmarkning.se
+d3031 2
+a3032 3
+/_astro/AdSlot$domain=samfalligheterna.se|idrottsbranschen.se
+/_astro/ArticlePaywall$domain=samfalligheterna.se|idrottsbranschen.se
+/_astro/ConsentBanner$domain=samfalligheterna.se|idrottsbranschen.se
 a3055 1
 @@/umbraco/engage/management$xmlhttprequest
 a3147 1
@@ -89,3 +114,5 @@ a3214 1
 ||cis.pulse-internal-pre.schibsted.io^$domain=omni.se
 a3722 1
 ||utmmanager.net^$third-party
+a3740 1
+||wct-3.com^$third-party
