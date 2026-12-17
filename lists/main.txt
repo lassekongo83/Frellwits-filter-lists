@@ -1109,6 +1109,7 @@ Video-Ad-$media,3p
 ||wb-analytics.onecruiter.com^
 ||widgets.sociablekit.com/get_ip.php
 ||wct-1.com^$third-party
+||wct-3.com^$third-party
 ||webformscr.com/apps/fc3/build/default-handler.js
 ||widget.matklubben.*/tracker
 ||widget.mytaste.*/blogcounter
@@ -1355,7 +1356,7 @@ utm_$document,removeparam=/^utm_/,domain=tv.nu|booli.se|expressen.se|aftonbladet
 /tracker$xhr,domain=kimbino.se
 /view$xhr,ping,domain=atl.nu|land.se|fraser.nu|recipify.com
 ?t=$xhr,empty,domain=kyrkanstidning.se|grundskoletidningen.se|forskoletidningen.se
-*$ping,domain=nordicinformer.com|fiskejournalen.se|fordonsteknik.net|byggteknik.org|forestindustry.org|autoteknik.net|entreprenoren.net|byggforum.net|feber.se|tjock.se|guldkanalen.se|butikstrender.se|pepperdeals.se|recipify.com|inkopsradet.se|upphandling24.se|svenskverkstad.se|samfalligheterna.se|transportnytt.se
+*$ping,domain=nordicinformer.com|fiskejournalen.se|fordonsteknik.net|byggteknik.org|forestindustry.org|autoteknik.net|entreprenoren.net|byggforum.net|feber.se|tjock.se|guldkanalen.se|butikstrender.se|pepperdeals.se|recipify.com|inkopsradet.se|upphandling24.se|svenskverkstad.se|samfalligheterna.se|idrottsbranschen.se|transportnytt.se
 ! Websites with no obvious or visible facebook login. Will just assume it's used for tracking.
 ||connect.facebook.net^$domain=friatider.se|fotosidan.se|ng.se|lektionsbanken.se|lajvo.se|kvinnatillkvinna.se|epochtimes.se|newsner.com|humorbibeln.se|sportbibeln.se|matbibeln.se|ettgottskratt.se|djurbibeln.se|nojeslivet.se|sillyseason.se|loppi.se|kyrkanstidning.se|tn.se|experimentarkivet.se
 ! Scriptlets
@@ -1469,7 +1470,6 @@ bredband.se,telepriskollen.se,kontantkort.se,simkort.se,xn--fackfrbund-icb.com##
 vilse.nu##.cookiebar
 pressbladet.se,svenskpress.se,foretagsbladet.se,gestrikemagasinet.se,cfanytt.se,lasarnas.se,hembostad.nu,nojesmagasinet.nu,halsasverige.se,mandarinmedia.se,svenskmusik.nu,motormagasinet.nu,konstmagasinet.nu,allpressen.se,seniorpressen.se,biblioteksbladet.se###cookiebar
 kurera.se,magasindagg.se##.newsletter-popup
-idrottsbranschen.se,axess.se###newsletter-popup
 aktuellsakerhet.se,maklarvarlden.se###newsletter
 dagensinnovation.se,nyheter.swebbtv.se,modernalivet.se###moove_gdpr_cookie_info_bar
 gais.se##.landing-page-main-partners, .hero-banner
@@ -2062,9 +2062,13 @@ svenskverkstad.se##svv-short-news-widget:has(.native-news-link)
 svenskverkstad.se##svv-wide-news-widget:has(.annons)
 svenskverkstad.se##block-3x3-news-widget:has-text(Sponsrat innehåll)
 altinget.se##a[href^="/sponsrade"]
-/_astro/AdSlot$domain=samfalligheterna.se
-/_astro/ConsentBanner$domain=samfalligheterna.se
+/_astro/AdSlot$domain=samfalligheterna.se|idrottsbranschen.se
+/_astro/ConsentBanner$domain=samfalligheterna.se|idrottsbranschen.se
+/_astro/ArticlePaywall$domain=samfalligheterna.se|idrottsbranschen.se
 samfalligheterna.se##.sf-annons, .sf-samtycke, .sf-start-sponsrat
+samfalligheterna.se##.sf-artikel-last[hidden]:remove-attr(hidden)
+idrottsbranschen.se##.ib-annons, .ib-samtycke, .ib-start-sponsrat
+idrottsbranschen.se##.ib-artikel-last[hidden]:remove-attr(hidden)
 lidingonyheter.se##.moban, #secondary .lidin-widget, #sidebar-secondary .widget_media_image
 sjofartstidningen.se###newsletter-overlay, #newsletter-modal
 advokaten.se##.cookieconsent-optin-marketing
@@ -2131,6 +2135,7 @@ gamereactor.se##+js(set, adblockEnabled, falseFunc)
 feber.se,tjock.se##div[role="dialog"][aria-label="Annons"], div[data-slot], div[data-native-slot="1"], article[data-feed-section="promotion"], .bank-outsider
 feber.se,tjock.se##.column:has(> div > a[target])
 feber.se,tjock.se##div[class$="_adstripeBox"]:upward(article)
+feber.se,tjock.se##article[data-native="true"]:upward(1)
 feber.se,tjock.se##a[onclick^="plausible"]:remove-attr(onclick)
 feber.se,tjock.se##+js(set-session-storage-item, fs, 1)
 feber.se,tjock.se##+js(set, dovideostuffAD, noopFunc)
@@ -3160,15 +3165,14 @@ aletorget.se,alingsastorget.se,almhulttorget.se,alvestatorget.se,amaltorget.se,a
 /plugins/pressidium-cookie-consent$script,domain=undervarttak.se
 /plugins/wpconsent-cookies-banner$script,domain=kampsportnews.se|teknikhype.se|densistavilan.se
 /plugins/wp-plugin-cookie-consent$script,domain=vegomagasinet.se
-/plugins/conzent$script,domain=konsumentmagasinet.se
 /plugins/itc-consent-mode$script,domain=publicistklubben.se
-/plugins/real-cookie-banner$domain=bebisvarlden.se|bluum.se|namnmarkning.se|gobokhandeln.se
+/plugins/real-cookie-banner$domain=bebisvarlden.se|bluum.se|gobokhandeln.se
 /plugins/cookies-and-content-security-policy$script,domain=fysioterapi.se
 /plugins/ilmenite-cookie-consent$script,domain=historiskan.se
 /plugins/cookie-samtycke$script,domain=storstad.se
-/plugins/proposition-cookie-consent$script,domain=samfalligheterna.se|idrottsbranschen.se
 /plugins/cm-cookie-consent$script,domain=viivilla.se
 /cookies-and-content$script,domain=freedomtravel.se
+/wp-content\/uploads\/[a-f0-9]+\/dist/$script,domain=namnmarkning.se
 
 ! -- Unbreak
 @@||payway-cdn-stage.adeprimo.se^
@@ -3642,7 +3646,7 @@ svenskfarmaci.se##.Dialog[data-dialog-skip-auto-open-for-utm-source-value="Newsl
 ||media.arto.se/*annons$image,domain=natursidan.se
 carup.se##div[id^="carup-"]
 fasting.nu##body:style(display:unset!important)
-konsumentmagasinet.se##.pricerunner, #Conzent, .conzent-modal, .price-part
+konsumentmagasinet.se##.samtyk-root
 indien.nu##.nyhetsochreseartiklar .views-row:has-text(/casino/i)
 pilsner.nu##:is(.et_pb_fullwidth_image, .et_pb_image) a:not([href^="/"]):not([href*="pilsner.nu"]), .mctb-position-bottom
 hifitorget.se##div[data-sponsored-label], .ht-ad-divider, .anchor-ad-spacer
