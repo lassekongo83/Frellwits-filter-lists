@@ -1,7 +1,7 @@
 ! Title: Frellwit's Swedish Filter
-! Last updated: Mon, 21 Dec 2026 06:55:04 +0000
+! Last updated: Tue, 22 Dec 2026 12:33:29 +0000
 ! Expires: 5 days
-! Diff-Path: patches/2026.12.21.415.patch#swefilter
+! Diff-Path: patches/2026.12.22.753.patch#swefilter
 ! Diff-Expires: 24 hours
 ! Description: A filter for uBlock Origin that aims to remove regional Swedish ads, tracking, annoyances, scams + badware, and unnecessary bloat.
 ! Homepage: https://github.com/lassekongo83/Frellwits-filter-lists
@@ -1101,8 +1101,8 @@ matkasse.se##div.fixed.bg-black\/80:empty
 matkasse.se##div.fixed.bg-black\/80:empty + div.fixed:has(button[aria-controls*="consent"])
 matochpyssel.nu##.loading:style(opacity:1!important)
 matpriskollen.se##.image-slider-hero:has([style*="/AnnonsBild"])
+matspar.se##div[aria-label="Om cookies"]
 matspar.se##div[id^="gpt-ad"]:upward(1)
-matspar.se##div[style="z-index: 2000;"],div[style="z-index: 2000;"] + div
 matspar.se##+js(json-prune, payload.ads campaigns.*)
 matspar.se##.overflow-hidden:style(overflow-y: initial !important;)
 medibok.se##noscript:has-text(mdp-deblocker-js-disabled):remove()
@@ -1129,6 +1129,7 @@ mkse.com##pre:has(.adsbygoogle)
 mkse.com##.textwidget a[href*="bit.ly"]
 mkse.com,voov.nu##.mcforms-wrapper
 mmabetz.se##.desktop-homepage-ad, .desktop-main-ad, .latest-betting-campaigns, .best-casino-section, .top-casino
+mmabetz.se##:is(.sidebar-wrapper .widget_text, .game-tips-item):has(a[href*="casino"])
 mmanytt.se##.front-banner, .front-banner-cover, #text-2, [class*="sponsrat-inlagg"], a[href*="://kampanjer."], .ohmbet_link, a[href*="adsrv.eacdn.com"], .jeg_postblock + .wpb_content_element, .spelbolag-text, .adbox, .fight-odds-aggressive, .mma-lw-slot
 mmanytt.se##.img-featured-posts-image:has(a[href$="/annons/"])
 mmanytt.se##.tablepress:has(a[href*="expekt"])
