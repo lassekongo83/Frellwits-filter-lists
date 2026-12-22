@@ -3412,6 +3412,7 @@ kamrat.com##+js(set, trap, noopFunc)
 /reklan$image,domain=lantbruksnet.se
 testfakta.se##.row-uppdragstest
 mmabetz.se##.desktop-homepage-ad, .desktop-main-ad, .latest-betting-campaigns, .best-casino-section, .top-casino
+mmabetz.se##:is(.sidebar-wrapper .widget_text, .game-tips-item):has(a[href*="casino"])
 /adsWatcherListAndProductPage$domain=camping.se
 /ads.head$domain=camping.se
 camping.se##.ads-above-header, .ads-teaser, .paragraph--type--ad-script, div[about*="/annons/"], a[href*="/sv/annons"]
@@ -3506,7 +3507,7 @@ icagruppen.se##div[ng-controller="CookieConsentCtrl"]
 /pres/bnrs$domain=diversia.social
 diversia.social##a[href*="?aktion=bannerclick"]
 matspar.se##.overflow-hidden:style(overflow-y: initial !important;)
-matspar.se##div[style="z-index: 2000;"],div[style="z-index: 2000;"] + div
+matspar.se##div[aria-label="Om cookies"]
 matspar.se##div[id^="gpt-ad"]:upward(1)
 matspar.se##+js(json-prune, payload.ads campaigns.*)
 forum.robsoft.nu##td[valign="middle"] > a[target="_blank"]
