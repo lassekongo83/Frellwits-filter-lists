@@ -2129,6 +2129,7 @@ gamereactor.se##+js(set, adblockEnabled, falseFunc)
 ||feber.se/native/$third-party
 ||mediadelivery.net/embed/*?autoplay=true$frame,removeparam=autoplay,domain=feber.se|tjock.se
 /\.se\/[a-z]+\/[a-z]+\/[a-z]+/$script,domain=feber.se|tjock.se
+/^https?:\/\/(www\.)?(feber|tjock)\.se\/(api\/)?[a-z]{5,12}\/[a-z]{5,12}(\/[a-z]{5,12})?\/$/$xhr,ping,1p,domain=feber.se|tjock.se
 /maxapi.js$domain=feber.se|tjock.se
 /api/status$domain=feber.se|tjock.se
 ||img.feber.se/k/$image,domain=feber.se|tjock.se
@@ -2137,13 +2138,9 @@ feber.se,tjock.se##.column:has(> div > a[target])
 feber.se,tjock.se##div[class$="_adstripeBox"]:upward(article)
 feber.se,tjock.se##article[data-native="true"]:upward(1)
 feber.se,tjock.se##a[onclick^="plausible"]:remove-attr(onclick)
-feber.se,tjock.se##+js(set-session-storage-item, fs, 1)
 feber.se,tjock.se##+js(set, dovideostuffAD, noopFunc)
 feber.se,tjock.se##+js(set, B.ab, false)
 feber.se,tjock.se##+js(set, B.pend, noopFunc)
-feber.se,tjock.se##+js(json-prune, event)
-feber.se,tjock.se##+js(prevent-fetch, url:/api\/.*$/)
-feber.se,tjock.se##+js(prevent-fetch, url:/^\/[a-z]+\/[a-z]+\/$/)
 feber.se,tjock.se##+js(set, stopped, falseFunc)
 feber.se,tjock.se##+js(set, send, noopFunc)
 /DAC.js$domain=swedroid.se
