@@ -1,10 +1,10 @@
-diff name:swefilter lines:131 checksum:7f935aac84
+diff name:swefilter lines:131 checksum:37eed34304
 d2 1
 a2 1
-! Last updated: Tue, 22 Dec 2026 12:33:29 +0000
+! Last updated: Wed, 23 Dec 2026 16:44:37 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.22.753.patch#swefilter
+! Diff-Path: patches/2026.12.23.1004.patch#swefilter
 d41 1
 d99 1
 a99 1
@@ -22,14 +22,13 @@ a546 1
 expressen.se##.teaser:has(a[href*="/annons"], a[href*="/brandstudio"], a[href*="/brand-studio"], a[href*="/kampanj."], a[href*="/lanapengar."], a[href*="/rabattkoder."], a[href*="/spel.expressen.se"], a[href$="/shopping/erbjudanden/"], .vignette--svg + a[href*="teknikensvarld."], .teaser__bottom--ad-marker)
 a558 1
 feber.se,tjock.se##article[data-native="true"]:upward(1)
-d561 1
-a561 1
-feber.se,tjock.se##div[role="dialog"][aria-label="Annons"], div[data-slot], div[data-native-slot="1"], article[data-feed-section="promotion"], .bank-outsider, div[class^="fz-"]
+d561 3
 a563 1
-feber.se,tjock.se##+js(prevent-fetch, url:/^\/[a-z]+\/[a-z]+\/$/)
+feber.se,tjock.se##div[role="dialog"][aria-label="Annons"], div[data-slot], div[data-native-slot="1"], article[data-feed-section="promotion"], .bank-outsider, div[class^="fz-"]
 a564 1
 feber.se,tjock.se##+js(set, B.pend, noopFunc)
-a565 2
+d566 1
+a566 2
 feber.se,tjock.se##+js(set, send, noopFunc)
 feber.se,tjock.se##+js(set, stopped, falseFunc)
 d615 1
@@ -107,8 +106,9 @@ a2703 1
 /plugins/real-cookie-banner$domain=bebisvarlden.se|bluum.se|gobokhandeln.se
 a3000 1
 /wp-content\/uploads\/[a-f0-9]+\/dist/$script,domain=namnmarkning.se
-a3033 1
+a3033 2
 /\.se\/[a-z]+\/[a-z]+\/[a-z]+/$script,domain=feber.se|tjock.se
+/^https?:\/\/(www\.)?(feber|tjock)\.se\/(api\/)?[a-z]{5,12}\/[a-z]{5,12}(\/[a-z]{5,12})?\/$/$xhr,ping,1p,domain=feber.se|tjock.se
 d3036 2
 a3037 3
 /_astro/AdSlot$domain=samfalligheterna.se|idrottsbranschen.se

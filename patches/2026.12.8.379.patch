@@ -1,10 +1,10 @@
-diff name:swefilter lines:170 checksum:7f935aac84
+diff name:swefilter lines:167 checksum:37eed34304
 d2 1
 a2 1
-! Last updated: Tue, 22 Dec 2026 12:33:29 +0000
+! Last updated: Wed, 23 Dec 2026 16:44:37 +0000
 d4 1
 a4 1
-! Diff-Path: patches/2026.12.22.753.patch#swefilter
+! Diff-Path: patches/2026.12.23.1004.patch#swefilter
 d81 1
 d99 1
 a99 1
@@ -28,19 +28,15 @@ expressen.se##.teaser:has(a[href*="/annons"], a[href*="/brandstudio"], a[href*="
 a557 1
 feber.se,tjock.se##article[data-native="true"]:upward(1)
 d559 2
-a560 5
+a560 2
 feber.se,tjock.se##div[class$="_adstripeBox"]:upward(article)
 feber.se,tjock.se##div[role="dialog"][aria-label="Annons"], div[data-slot], div[data-native-slot="1"], article[data-feed-section="promotion"], .bank-outsider, div[class^="fz-"]
-feber.se,tjock.se##+js(json-prune, event)
-feber.se,tjock.se##+js(prevent-fetch, url:/api\/.*$/)
-feber.se,tjock.se##+js(prevent-fetch, url:/^\/[a-z]+\/[a-z]+\/$/)
 a561 1
 feber.se,tjock.se##+js(set, B.pend, noopFunc)
-a562 2
+d563 2
+a564 3
 feber.se,tjock.se##+js(set, send, noopFunc)
 feber.se,tjock.se##+js(set, stopped, falseFunc)
-d564 1
-a564 1
 feber.se,tjock.se##.column:has(> div > a[target])
 d612 1
 a612 1
@@ -144,8 +140,9 @@ a2962 1
 /wp-content/banners$image,frame
 a2995 1
 /wp-content\/uploads\/[a-f0-9]+\/dist/$script,domain=namnmarkning.se
-a3028 1
+a3028 2
 /\.se\/[a-z]+\/[a-z]+\/[a-z]+/$script,domain=feber.se|tjock.se
+/^https?:\/\/(www\.)?(feber|tjock)\.se\/(api\/)?[a-z]{5,12}\/[a-z]{5,12}(\/[a-z]{5,12})?\/$/$xhr,ping,1p,domain=feber.se|tjock.se
 d3031 2
 a3032 3
 /_astro/AdSlot$domain=samfalligheterna.se|idrottsbranschen.se
