@@ -1,7 +1,7 @@
 ! Title: Frellwit's Swedish Filter
-! Last updated: Sat, 26 Dec 2026 06:14:17 +0000
+! Last updated: Sun, 27 Dec 2026 04:53:41 +0000
 ! Expires: 5 days
-! Diff-Path: patches/2026.12.26.374.patch#swefilter
+! Diff-Path: patches/2026.12.27.293.patch#swefilter
 ! Diff-Expires: 24 hours
 ! Description: A filter for uBlock Origin that aims to remove regional Swedish ads, tracking, annoyances, scams + badware, and unnecessary bloat.
 ! Homepage: https://github.com/lassekongo83/Frellwits-filter-lists
@@ -1388,6 +1388,7 @@ shoegazing.se###main-sidebar .widget_media_image, #post-sidebar .widget_media_im
 shoegazing.se##.widget_text:has(.adsbygoogle)
 shortcut.se##div[class^="baner"], a[target="_blank"] img, .banner-wrap
 shortcut.se##.category-tag:has-text(/annons/i):upward(a)
+shortcut.se##.text-xs.uppercase:has-text(Annons):upward(aside)
 sidebanner$image,domain=samnytt.se|samnytt.nu
 signprint.se##.elementor-top-section p:has-text(/sponsr/i):upward(.jet-listing-grid__item)
 siljannews.se##article:has(a[href^="/annons"])
@@ -3672,6 +3673,7 @@ _banner.php?$domain=tvmatchen.nu
 ||stats.helsingborg.se^
 ||stats.jibber.social^
 ||stats.poddtoppen.se^
+||stay22.com^$third-party
 ||stayfriends.de/metatag
 ||step.dk^$third-party
 ||stm.eniro.se^
